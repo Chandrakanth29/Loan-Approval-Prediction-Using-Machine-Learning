@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+.DS_Store
+
+# Generated at runtime -- not source files, safe to regenerate
+loan_approval_model.pkl
+Loan_Status_Predictions.csv
